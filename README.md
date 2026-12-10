@@ -22,8 +22,8 @@ I build and maintain backend systems for a martech SaaS platform that helps busi
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ### 💼 Experience
-- **Backend Developer**, [Company Name] (Nov 2025 – Present)
-- **Backend Developer Intern**, [Company Name] (Feb 2025 – Oct 2025)
+- **Backend Developer**, [Hana Software AI] (Nov 2025 – Present)
+- **Backend Developer Intern**, [Hana Software AI] (Feb 2025 – Oct 2025)
 
 ### 🌱 Currently
 - Strengthening backend fundamentals: system design, SQL performance, and clean architecture
